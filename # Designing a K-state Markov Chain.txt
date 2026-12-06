@@ -1,0 +1,29 @@
+# Designing a K-state Markov Chain
+
+This assignment is designed to reinforce your understanding of a Discrete Time Markov Chain (DTMC) that was described in the lecture notes last week.
+
+Recall that a system modeled as a DTMC can be in K states - where K = 2,3,...
+
+The system model is a random process that evolves in discrete time steps : It can be represented as $X_n \quad n = 0, 1, 2...$ where the index n represents the discrete time step, starting at time n=0.
+
+Denote the states as : $S_1, S_2, \dots S_K$
+
+The DTMC is specified by a K x K probability transition matrix P where the element $p_{ij} = P[X_n \in S_j \mid X_{n-1} \in S_i]$ is the probability of transitioning to state $S_j$ at time n from state $S_i$ at time n-1.
+
+The sum of the probabilities in each row of P should equal to one.
+
+Assume also that when in state $S_i$ the system generates a numerical outcome that we denote as $O_i$ . That is $X_n \in S_i \quad \text{implies} \quad X_n = O_i$
+
+In some states the outcome can be positive valued and in others the outcome can be negative valued. These outcomes can reflect gains or losses that the system accrues as it evolves over time.
+
+In this assignment you are to extend the two-state DTMC examples given last week to a 4-state DTMC and select a subset of states to have positive outcomes.
+
+Specify the 4 x 4 probability transition matrix and calculate the sum $T_N = \sum_{n=1}^{N} X_n$ that reflects the total sum of the outcomes over N time steps.
+
+Graph $T_N$ as N increases from 100 to 1000 and submit this figure along with a specification of P and the vector of outcomes specified across the K states.
+
+The starting state at n=0 can be set to $S_1$.
+
+This can be done in MATLAB.
+
+Understand the dynamics of this system as we move next to applying decisions at each state in the extension to Markov Decision Processes (MDPs) where the objective may be to maximize a reward or minimize a total cost function.  We will be looking at how reinforcement learning - a technique used in machine learning problems works using MDP's in the next lesson.
