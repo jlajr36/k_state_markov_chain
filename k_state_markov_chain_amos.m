@@ -33,10 +33,11 @@ end
 figure('Name', 'HIL Markov Chain Simulation', 'Color', 'w');
 plot(1:N, cumulativeTotal, 'b-', 'LineWidth', 1.8);
 grid on;
-xlabel('Step Count (N)', 'FontSize', 12, 'FontWeight', 'bold');
-ylabel('Cumulative Outcome T_N', 'FontSize', 12, 'FontWeight', 'bold');
-title('Cumulative Outcome T_N vs Time Steps N (HIL Bench Test)', 'FontSize', 14);
-xlim([100, 1000]); % Focus plot on N = 100 to 1000 as requested
+xlabel('Step Count (N)', 'FontSize', 12, 'FontWeight', 'bold', 'Color', [0 0 0]);
+ylabel('Cumulative Outcome T_N', 'FontSize', 12, 'FontWeight', 'bold', 'Color', [0 0 0]);
+title('Cumulative Outcome T_N vs Time Steps N (HIL Bench Test)', 'FontSize', 14, 'Color', [0 0 0]);
+xlim([100, 1000]); % Focus plot on N = 100 to 1000
+set(gca, 'XColor', [0 0 0], 'YColor', [0 0 0], 'FontWeight', 'bold');
 
 %% 4. (Optional) Run 5 Monte Carlo Trials for Comparison
 hold on;
